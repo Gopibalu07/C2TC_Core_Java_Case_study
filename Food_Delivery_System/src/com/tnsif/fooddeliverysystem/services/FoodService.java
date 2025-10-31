@@ -8,8 +8,12 @@ public class FoodService {
     private List<DeliveryPerson> deliveryPersons = new ArrayList<>();
     private List<Order> orders = new ArrayList<>();
 
-    public void addRestaurant(Restaurant r) { restaurants.add(r); }
-    public List<Restaurant> getRestaurants() { return restaurants; }
+    public void addRestaurant(Restaurant r) { 
+    	restaurants.add(r); 
+    	}
+    public List<Restaurant> getRestaurants() { 
+    	return restaurants; 
+    	}
 
     public void addFoodItemToRestaurant(int restId, FoodItem foodItem) {
         for (Restaurant r : restaurants) {
@@ -55,7 +59,9 @@ public class FoodService {
         }
     }
 
-    public void addOrder(Order order) { orders.add(order); }
+    public void addOrder(Order order) { 
+    	orders.add(order); 
+    	}
 
     public void viewOrders() {
         for (Order o : orders) {
